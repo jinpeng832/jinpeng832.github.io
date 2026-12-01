@@ -15,4 +15,4 @@
 
 [GitHub Pages 官方指南](https://docs.github.com/en/pages/quickstart) · [OpenReview 个人资料官方指南](https://docs.openreview.net/getting-started/creating-an-openreview-profile)
 
-页面字体使用 Instrument Serif 和 Source Sans 3，许可证位于 `assets/fonts/`。
+页面字体使用 Instrument Serif 和 Source Sans 3，字体文件和许可证均位于仓库根目录。
